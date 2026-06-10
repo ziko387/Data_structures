@@ -15,7 +15,7 @@ class Binary1{
         }
 
         while(root != null){
-            if()
+
         }
 
         
